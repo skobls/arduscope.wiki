@@ -2,8 +2,11 @@ Welcome to the arduscope wiki!
 
 (**TODO**: general discription of the project)
 
-* (**TODO**: Project archtecture)
+## Project archtecture
     * (**TODO**: hardware)
     * (**TODO**: software)
-* (**TODO**: Toolchain: what should one use to edit/use our product?)
-* (**TODO**: Roadmap: What we will do, in which order, and by which dates?)
+## Toolchain
+what should you use to edit/use our product?
+
+# Roadmap
+ What we will do, in which order, and by which dates?)
