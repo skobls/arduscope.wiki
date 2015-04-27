@@ -16,3 +16,5 @@ What kind of EM protection do we have to install? Is the oscilloscope intended f
 === User behaviour ===
 (How often is a user physically capable of pressing buttons; Screen refreshment rate; Max. rotation rate of an angular encoder etc.)
 
+== Hardware limitations ==
+(precision and sampling rate of ADC; characteristics of the display; computational power of the microcontroller; speed of communication interfaces, etc.)
