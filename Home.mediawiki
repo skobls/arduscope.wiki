@@ -1,10 +1,11 @@
 Welcome to the arduscope wiki!
 
-(**TODO**: general discription of the project)
+
 
 == Project archtecture ==
-* (**TODO**: hardware)
-* (**TODO**: software)
+* [[Hardware]]
+* [[Software]]
+
 == Toolchain ==
 what should you use to edit/use our product?
 
