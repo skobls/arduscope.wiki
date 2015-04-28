@@ -1,3 +1,10 @@
+When we are using an ADC, we usually imply that the analog process stays constant within the measurement time.
+But what happens if it is not true? How should an ADC treat a signal whose value changes rapidly during the conversion period? And, by the way, how likely is such situation to happen?
+
+From the signal processing we know that the measurement time should span not longer than the half of the inverse highest frequency (this is called the Nyquist theorem). 
+
+...
+
 From the point of view of signal processing, 'sampling' means capturing a part of a signal with the help of a windowing function:
 
 [[https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/sampling%20scheme.png]]
