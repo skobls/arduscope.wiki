@@ -4,6 +4,7 @@ Welcome to the arduscope wiki!
 
 == Project archtecture ==
 * [[Requirements analysis]]
+* [[Analog measurements principle]]
 * [[Hardware]]
 * [[Software]]
 
