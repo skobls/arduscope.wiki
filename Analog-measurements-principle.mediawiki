@@ -1,1 +1,4 @@
 From the point of view of signal processing, 'sampling' means capturing a part of a signal with the help of a windowing function:
+
+The scheme above will have the following signals:
+[[File:https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/sampling%20plot.png]]
