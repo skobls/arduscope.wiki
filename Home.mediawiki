@@ -3,6 +3,7 @@ Welcome to the arduscope wiki!
 
 
 == Project archtecture ==
+* [[Requirements analysis]]
 * [[Hardware]]
 * [[Software]]
 
