@@ -1,0 +1,1 @@
+From the point of view of signal processing, 'sampling' means capturing a part of a signal with the help of a windowing function:
