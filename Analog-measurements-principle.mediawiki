@@ -10,12 +10,12 @@ Actually, not necessarily if we use a sample-and-hold circuit:
 
 [[https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/ADC-SnH.png]]
 
-From the point of view of signal processing, 'sampling' means capturing a part of a signal with the help of a windowing function:
+The S&H unit captures the analog input and keeps the sampled analog value constant at its output. Below you can see a Simulink model of the S&H unit.
 
 [[https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/sampling%20scheme.png]]
 
-The scheme above will have the following signals:
+From the point of view of signal processing, 'sampling' means capturing a part of a signal with the help of a windowing function. The S&H unit does exactly this, which relieves the ADC from the tight timings of the windowing function. The scheme above will have the following signals:
 
 [[https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/sampling%20plot.png]]
 
-The multiplication by the window function selects the part of the signal we are interested in. But the selected part (purple) is not enough by itself: as you can see from the plot, it can vary quite quickly. What should the ADC give at the output if the input signal changes significantly during the measurement time? This problem can be solved if we average the purple signal (average means sum (or integrate) and divide by the duration). The result of integration stays constant even after the windowing function has returned to zero. After we have integrated the captured fragment, we can transform it to a digital word with arbitrarily low speed!
+The multiplication by the window function selects the part of the signal we are interested in. But the selected part (purple) is not enough by itself: as you can see from the plot, it it is still the input signal and can vary quite quickly. This problem can be solved if we average the purple signal (average means sum (or integrate) and divide by the duration). The result of integration stays constant even after the windowing function has returned to zero. After we have integrated the captured fragment, we can transform it to a digital word with arbitrarily low speed!
