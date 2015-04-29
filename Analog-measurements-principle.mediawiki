@@ -25,4 +25,12 @@ The multiplication by the window function selects the part of the signal we are 
 To sum up, we can still use slow ADCs to measure a fast signal. We only need a Sample-and-Hold unit and a window function which satisfies the Nyquist theorem.
 
 == Data acquisition modes ==
-As we have just seen, the low speed of ADC does not prevent us from acquiring an individual measurement, regardless to how fast the signal is. Unfortunately, the speed of ADC restricts the ''rate'' of measured data.
+If we are dealing with a slow signal, which does not require the S&H unit, the oscilloscope can safely work in the '''one-shot mode''', where the measurements are taken one after another, at the rate convenient for the ADC:
+
+(TODO: add picture)
+
+However, things become more complicated if the signal is fast.
+As we have seen in the previous section, the low speed of ADC does not prevent us from acquiring an individual measurement, regardless to how fast the signal is. Unfortunately, the speed of ADC restricts the ''rate'' of measured data.
+As a result, the oscilloscope might be unable to provide a sufficient density of measurements. This problem can be partially solved if we use the '''interleaved mode'''. The latter is possible only for periodic signals. Instead of taking all the measurements within one period, as in the one-shot mode, we shall take one measurement per period, but each time in different point of the period. After the measurements are aggregated, we will get the plot of the measured signal.
+
+(TODO: add picture)
