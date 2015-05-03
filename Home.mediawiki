@@ -30,4 +30,5 @@ Advanced user interface:
 Advanced functionality
 * Spectral analyzer (FFT transform)
 * Sample&Hold circuitry
+* Interleaved acquisition mode
 * Interpolation between the measurement points (if appears necessary; it might, if we wish to zoom in time) 
