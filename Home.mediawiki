@@ -18,7 +18,7 @@ The arduscope will be implemented in several versions.
 This version shall contain only the basic functionality, which is essential for an oscilloscope:
 * start/stop measurement
 * plot the interface on the screen
-* selection of the analog input
+* selection of the analog input (there will be only one curve, but let the user select form which input to measure)
 
 === Version 1 ===
 Advanced user interface:
