@@ -12,4 +12,22 @@ Welcome to the arduscope wiki!
 what should you use to edit/use our product?
 
 == Roadmap ==
-What we will do, in which order, and by which dates?
+The arduscope will be implemented in several versions.
+
+=== Version 0.1 ===
+This version shall contain only the basic functionality, which is essential for an oscilloscope:
+* start/stop measurement
+* plot the interface on the screen
+* selection of the analog input
+
+=== Version 1 ===
+Advanced user interface:
+* Time/Voltage resolution
+* Time/Voltage bias
+* Simultaneous measurements at multiple channels
+
+=== Version 2 ===
+Advanced functionality
+* Spectral analyzer (FFT transform)
+* Sample&Hold circuitry
+* Interpolation between the measurement points (if appears necessary; it might, if we wish to zoom in time) 
