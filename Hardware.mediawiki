@@ -1,6 +1,20 @@
+== Main Board ==
+
+* [[Arduino Mega 2560|http://www.arduino.cc/en/Main/arduinoBoardMega2560]]
+* [[mSD Shield|http://www.watterott.com/de/Arduino-mSD-Shield]]
+
 == Data acquisition ==
+[[Sparkfun Danger Shield|https://www.sparkfun.com/products/11649]]
 
 == Graphical display ==
 
+[[MI0283QT2: LCD + Touchpanel|http://www.watterott.com/en/MI0283QT-2]]
+
 == User input ==
+
+[[MI0283QT2: LCD + Touchpanel|http://www.watterott.com/en/MI0283QT-2]]
+
+= Wiring Diagram =
+(''TODO'': add picture)
+
 
