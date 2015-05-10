@@ -1,3 +1,4 @@
+= Arduino modules =
 == Main Board ==
 
 * [[Arduino Mega 2560|http://www.arduino.cc/en/Main/arduinoBoardMega2560]]
@@ -15,6 +16,6 @@
 [[MI0283QT2: LCD + Touchpanel|http://www.watterott.com/en/MI0283QT-2]]
 
 = Wiring Diagram =
-(''TODO'': add picture)
+('''TODO''': add picture)
 
 
