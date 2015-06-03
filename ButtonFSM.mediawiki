@@ -2,7 +2,7 @@ When you have to poll a digital input, you often have to take some actions on a 
 
 [[https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/digital-filtering.png]]
 
-We may associate the given timing diagram with a button: nothing has to be done as long the button is in a steady state (both pressed and released). On other hand, when the we press the button (i.e. it changes its state from 'released' to 'pushed') we are likely to want something done. Finally, releasing shouldn't cause the same reaction as the pressing.
+We may associate the given timing diagram with a button: nothing has to be done as long the button is in a steady state (both pressed and released). On other hand, when the we press the button (i.e. it changes its state from 'released' to 'pushed') we are likely to want something done. Finally, releasing usually shouldn't cause the same reaction as the pressing. 
 
 a novice programmer would probably solve the problem with such a code:
 
@@ -25,3 +25,27 @@ Most of mechanical switches suffer on this effect. Wikipedia gives a good [[desc
 As you can see, the raising fronts due to the bounce effect come in groups. Hence one button press will trigger the reaction multiple times. You cannot even predict how many times the code will trigger. It highly depends on he polling rate.
 
 Does this mean that decreasing the polling rate is the solution of the bounce broblem? Yes, but up to some extent. Decreasing the polling rate will introduce response latency.
+
+This problem is traditionally solved by adding a guard time interval (also called a debounce interval): as soon as the rising edge is detected, the line has to be observed for some amount of time. If the digital value stays high (or low) for the whole period then the edge is considered confirmed, and the reaction takes place. Otherwise (if the line returned to its previous state) the edge is treated as a false alarm. In terms of code this means either invocation of a timer or, if the input line is polled periodically, introducing a variable which would be counted up towards some limit:
+
+ uint8_t current_sample = /*read the line state*/;
+ static uint8_t previous_sample;
+ static uint8_t debounce_timer; // can count up to 255, if higher value is needed, use uint16_t
+ #define DEBOUNCE_THRESHOLD 20 //  adjust this value to balance response latency vs. multiple triggerings
+
+ if (current_sample  == 1)
+ {
+   if(previous_sample == 0)
+   { // enter debounce
+     debounce_timer = 0;  }
+   if(debounce_timer == DEBOUNCE_THRESHOLD)
+   {
+     //Do something
+   }
+   // increment the timer
+   if(debounce_timer <= DEBOUNCE_THRESHOLD)
+   {  debounce_timer++;  }
+   
+ }
+ previous_sample = current_sample
+
