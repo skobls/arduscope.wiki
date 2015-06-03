@@ -5,3 +5,7 @@ As for the version 0.1, the software can be divided into several aspects:
 * '''User data input'''
 ** '''touchpanel data acquisition''' -- the abovementioned `GraphicsLib` and `MI0283QT2::GraphicsLib` classes;
 ** '''buttons raw data''' -- `digitalRead()` from the plain `arduino` library;
+
+The raw data from buttons and the touchpanel is filtered with the help of the [[ButtonFSM]] class, which is equally helpful for abstracting from both physical and GUI buttons
+
+The GUI elements are all derived from the [[Widget]] class, which introduces some unification.
