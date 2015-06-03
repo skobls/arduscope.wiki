@@ -2,6 +2,8 @@ When you have to poll a digital input, you often have to take some actions on a 
 
 [[https://github.com/skobls/arduscope/blob/master/documentation/project%20docs/pictures/digital-filtering.png]]
 
+We may associate the given timing diagram with a button: nothing has to be done as long the button is in a steady state (both pressed and released). On other hand, when the we press the button (i.e. it changes its state from 'released' to 'pushed') we are likely to want something done. Finally, releasing shouldn't cause the same reaction as the pressing.
+
 a novice programmer would probably solve the problem with such a code:
 
  uint8_t current_sample = /*read the line state*/;
@@ -16,6 +18,10 @@ a novice programmer would probably solve the problem with such a code:
 On its own, this is quite normal solution... as long as there is only one input channel and the signal is that simple.
 
 == Contact bounce == 
-Most of mechanical switches suffer on this effect. Wikipedia gives a good [[description|http://en.wikipedia.org/wiki/Switch#Contact_bounce]], as well as a good picture:
+Most of mechanical switches suffer on this effect. Wikipedia gives a good [[description|http://en.wikipedia.org/wiki/Switch#Contact_bounce]], as well as a good example of an oscillogramm of a real switch:
 
 [[http://upload.wikimedia.org/wikipedia/commons/a/ac/Bouncy_Switch.png]]
+
+As you can see, the raising fronts due to the bounce effect come in groups. Hence one button press will trigger the reaction multiple times. You cannot even predict how many times the code will trigger. It highly depends on he polling rate.
+
+Does this mean that decreasing the polling rate is the solution of the bounce broblem? Yes, but up to some extent. Decreasing the polling rate will introduce response latency.
