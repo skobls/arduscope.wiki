@@ -32,7 +32,6 @@ This problem is traditionally solved by adding a guard time interval (also calle
  static uint8_t previous_sample;
  static uint8_t debounce_timer; // can count up to 255, if higher value is needed, use uint16_t
  #define DEBOUNCE_THRESHOLD 20 //  adjust this value to balance response latency vs. multiple triggerings
- 
  if (current_sample  == 1)
  {
    if(previous_sample == 0)
