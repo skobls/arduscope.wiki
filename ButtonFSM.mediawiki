@@ -45,7 +45,6 @@ This problem is traditionally solved by adding a guard time interval (also calle
    // increment the timer
    if(debounce_timer <= DEBOUNCE_THRESHOLD)
    {  debounce_timer++;  }
-   
  }
  previous_sample = current_sample
 
