@@ -1,0 +1,7 @@
+As for the version 0.1, the software can be divided into several aspects:
+
+* '''Analog data acquisition''' --- done with the `analogRead()` function, which is a part of plain `arduino` library
+* '''Raw graphic data output''' --- done with the `GraphicsLib` and `MI0283QT2::GraphicsLib` classes, which are provided by the Watterott electronics -- the manufacturer of the shield [[Link|https://github.com/watterott/Arduino-Libs]]
+* '''User data input'''
+** '''touchpanel data acquisition''' -- the abovementioned `GraphicsLib` and `MI0283QT2::GraphicsLib` classes;
+** '''buttons raw data''' -- `digitalRead()` from the plain `arduino` library;
