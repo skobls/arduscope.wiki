@@ -6,9 +6,16 @@ a novice programmer would probably solve the problem with such a code:
 
  uint8_t current_sample = /*read the line state*/;
  static uint8_t previous_sample;
- if ((current_sample == 1)
+ if ((current_sample  == 1)
    &&(previous_sample == 0))
  {
      // do some action
  }
  previous_sample = current_sample
+
+On its own, this is quite normal solution... as long as there is only one input channel and the signal is that simple.
+
+== Contact bounce == 
+Most of mechanical switches suffer on this effect. Wikipedia gives a good [[description|http://en.wikipedia.org/wiki/Switch#Contact_bounce]], as well as a good picture:
+
+[[http://upload.wikimedia.org/wikipedia/commons/a/ac/Bouncy_Switch.png]]
